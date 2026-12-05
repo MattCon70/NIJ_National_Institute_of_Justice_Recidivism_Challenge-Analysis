@@ -1,0 +1,20 @@
+{
+  "run_timestamp_utc": "2026-12-05T21:02:34+00:00",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "shap": "0.54.1",
+  "sklearn": "1.8.0",
+  "xgboost": "3.4.1",
+  "config": {
+    "SEED": 42,
+    "TEST_SIZE": 0.3,
+    "THRESHOLD": 0.5,
+    "INC_CUTOFF": 5,
+    "N_BOOT": 1000,
+    "PRIMARY_SPEC": "Full",
+    "INCLUDE_GENDER": true
+  },
+  "analytic_sample_n": 25360
+}

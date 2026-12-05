@@ -1,0 +1,6 @@
+Sample,Model,n train,n test,Base rate Black,Base rate White,AUC,FPR ratio [95% CI],FNR ratio [95% CI],Gap in mean predicted risk
+No arrest in years 1-2; outcome = arrest in year 3,Georgia score (>= 5),9332,4000,0.19710906701708278,0.18695398951659872,0.5666326847445672,"1.06 [1.01, 1.11]","0.89 [0.69, 1.16]",
+No arrest in years 1-2; outcome = arrest in year 3,RF History,9332,4000,0.19710906701708278,0.18695398951659872,0.6429331459909164,"1.07 [0.99, 1.16]","1.03 [0.85, 1.23]",0.013440584759824126
+No arrest in years 1-2; outcome = arrest in year 3,RF Full,9332,4000,0.19710906701708278,0.18695398951659872,0.6821348680629783,"1.21 [1.11, 1.31]","0.73 [0.59, 0.90]",0.011568754802578796
+No arrest in years 1-2; outcome = arrest in year 3,RF Full - employment,9332,4000,0.19710906701708278,0.18695398951659872,0.6676411364422373,"1.18 [1.08, 1.29]","0.84 [0.69, 1.02]",0.014724259216079616
+No arrest in years 1-2; outcome = arrest in year 3,RF Full - employment - gang,9332,4000,0.19710906701708278,0.18695398951659872,0.6635966450282962,"1.14 [1.06, 1.25]","0.86 [0.71, 1.03]",0.01123471240226298

@@ -1,0 +1,6 @@
+Inputs,Validation,AUC (pooled),AUC range across folds,FPR ratio [95% PUMA-cluster CI],FNR ratio
+History,Held-out PUMAs (5 folds),0.7055129540902968,0.695-0.717,"1.10 [1.05, 1.14]",1.0453124063127308
+History,Random 5-fold,0.7057772541701969,,"1.10 [1.05, 1.16]",1.038971597356961
+Full,Held-out PUMAs (5 folds),0.7828494082670576,0.772-0.797,"1.29 [1.20, 1.36]",0.8321795193276414
+Full,Random 5-fold,0.7824317121037916,,"1.27 [1.20, 1.34]",0.8351480550684058
+Georgia score,Full sample (no fitting),0.6054668203701978,,"1.10 [1.06, 1.14]",0.8841608066479539

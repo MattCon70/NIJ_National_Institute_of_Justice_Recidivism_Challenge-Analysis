@@ -1,0 +1,4 @@
+Step,Action,Rows before,Rows after,Rows removed,Rationale
+1,Drop rows with missing 3-year outcome,25835,25835,0,A supervised target is required.
+2,Convert Yes/No outcome columns to 0/1,25835,25835,0,Strict mapping; verified Recidivism_Within_3years == any(Year1..Year3).
+3,Drop rows with missing Supervision_Risk_Score_First,25835,25360,475,Incumbent-score benchmark needs a score; excluded rows' 3-yr recidivism rate = 0.642 (retained rows: 0.576).

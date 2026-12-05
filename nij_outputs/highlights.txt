@@ -1,0 +1,11 @@
+A. Release-time (History) models: AUC RF 0.708, XGBoost 0.712, logistic regression 0.709 vs Georgia 0.599. FPR ratios at 0.50: Random forest 1.08 [1.00, 1.18]; XGBoost 1.19 [1.11, 1.28]; Logistic regression 1.21 [1.11, 1.34].
+
+B. Repeated splits (n = 30): FPR ratio Georgia 1.10, RF History 1.11, RF Full 1.29.
+
+C. Paired contrasts (Nadeau-Bengio p): AUC: RF History - Georgia: +0.099 (p = 0.000); AUC: RF Full - Georgia: +0.177 (p = 0.000); AUC: RF Full - RF History: +0.077 (p = 0.000); FPR ratio: RF History - Georgia (threshold 0.50): +0.009 (p = 0.749); FPR ratio: RF History - Georgia (matched flag rate): +0.017 (p = 0.458); FPR ratio: RF Full - Georgia (threshold 0.50): +0.185 (p = 0.000); FPR ratio: RF Full - Georgia (matched flag rate): +0.054 (p = 0.041); FPR ratio: RF Full - RF History: +0.176 (p = 0.000); Accuracy: RF History - Georgia (matched flag rate): +0.060 (p = 0.000); FPR ratio: Full - (Full - employment): +0.110 (p = 0.009); FPR ratio: Full - (Full - gang): +0.042 (p = 0.067); FPR ratio: Full - (Full - employment - gang): +0.173 (p = 0.000)
+
+D. Men only (RF Full / RF History / Georgia FPR ratio): 1.40 [1.25, 1.59] / 1.11 [1.02, 1.23] / 1.20 [1.13, 1.27].
+
+E. Outcome restricted to years 2-3 among parolees without a year-1 arrest (RF Full / RF History): 1.19 [1.10, 1.30] / 1.07 [0.99, 1.15].
+
+F. Mitigation (FPR ratio): Baseline: single threshold 0.50: 1.34 [1.21, 1.52]; Group-specific thresholds (Black 0.54, White 0.50): 1.05 [0.94, 1.19]; FPR-parity post-processing (randomized): 1.00 [0.92, 1.09]; Equalized-odds post-processing (randomized; Hardt et al., 2016): 1.00 [0.92, 1.08]
