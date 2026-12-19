@@ -1,0 +1,19 @@
+1. SAMPLE: N = 25,360 Georgia parolees (57.4% Black); 3-year re-arrest rate = 0.576 (Black 0.585, White 0.563; gap +2.2 pp, chi-square p = 3.8e-04).
+
+2. PERFORMANCE (Full spec, test n = 7,608): Random Forest AUC = 0.779, XGBoost AUC = 0.814, Georgia risk score AUC = 0.599. History-only RF AUC = 0.708. 5-fold CV AUC (RF, Full) = 0.782 +/- 0.007.
+
+3. SHAP: top inputs by mean |SHAP| = Percent_Days_Employed (0.067), Gang_Affiliated (0.030), _v1 (0.030). Functional-form check: Prior_Arrest_Episodes_Felony: curves correlate r = 1.00, max cell difference = 0.002; Percent_Days_Employed: curves correlate r = 1.00, max cell difference = 0.004.
+
+4. SHAP GAP DECOMPOSITION: mean predicted risk gap (BLACK - WHITE) = +0.023; largest single contributor = Percent_Days_Employed (+0.016, 68% of the gap).
+
+5. FAIRNESS AT THE DEFAULT THRESHOLD: RF FPR ratio = 1.34x [95% CI 1.21, 1.52], RF FNR ratio = 0.83x [95% CI 0.76, 0.93]; Georgia score (>= 5) FPR ratio = 1.06x [95% CI 1.01, 1.11], FNR ratio = 0.88x [95% CI 0.78, 0.98].
+
+6. UNAWARENESS DIAGNOSTIC (RF FPR ratio by specification): History = 1.08; Full = 1.34; Full+PUMA = 1.33; Full+Race (diagnostic) = 1.33.
+
+7. CALIBRATION: mean |calibration gap| = 0.092 (BLACK) vs 0.118 (WHITE) for the RF (6 quantile bins).
+
+8. THRESHOLDS: RF FPR ratio ranges 1.01x - 1.85x across stable thresholds 0.20-0.80 (unstable: [0.7, 0.75, 0.8]).
+
+9. ROBUSTNESS: ten random splits give RF AUC 0.783 (SD 0.004) and RF FPR ratio 1.28 (range 1.20-1.37).
+
+10. NIJ vs COMPAS: base-rate gap +2.2 pp vs +13.2 pp; key prior-record SMD -0.03 vs +0.42; RF FPR ratio 1.34 vs 1.88; incumbent FPR ratio 1.06 vs 1.81; base-rate odds ratio component 1.06 vs 1.94.

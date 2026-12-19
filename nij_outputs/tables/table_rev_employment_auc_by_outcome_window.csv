@@ -1,0 +1,4 @@
+Outcome,n,AUC of employment alone
+3-year outcome (all parolees),24900,0.6264308716164577
+Year-1 arrest (all parolees),24900,0.6769955596312751
+"Arrest in years 2-3, among parolees with no year-1 arrest",17359,0.5559839741876627
