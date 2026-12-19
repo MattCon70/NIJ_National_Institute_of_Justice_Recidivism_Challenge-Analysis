@@ -1,0 +1,13 @@
+# Environment of the reported run (Python 3.13.18). Install with:  pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.8.0
+xgboost==3.4.1
+shap==0.54.1
+fairlearn==0.15.0
+scipy==1.18.1
+matplotlib==3.11.2
+# to execute the notebook from the command line (jupyter nbconvert --execute) or in Jupyter
+ipykernel==7.4.0
+nbformat==5.11.1
+nbconvert==7.17.2
